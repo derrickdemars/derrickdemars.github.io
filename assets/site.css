@@ -67,6 +67,8 @@ body{font-family:var(--ui-font);}
 .bar nav > :first-child{margin-left:auto;} /* right-aligned when it fits, scrolls from the left when it does not */
 .bar nav a{color:var(--nav); text-decoration:none;}
 .bar nav [aria-current="page"]{color:var(--ink); font-weight:700;}
+/* A "Preprint" link stays hidden until its href is filled in with the PDF's path */
+a[data-preprint][href=""]{display:none !important;}
 /* When the links do not fit (phones), they scroll sideways and fade at whichever edge has more to see.
    The site behaviors script sets data-fade="l", "r", or "l r" on the nav from its scroll position. */
 @property --fade-l{syntax:'<length>'; inherits:false; initial-value:0px;}
@@ -174,6 +176,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible{outline:2px solid v
   .foot{grid-template-columns:1fr; row-gap:12px; justify-items:center;}
   .foot > div{text-align:center !important;}
   .foot .f-mid{order:-1;}
+}
+/* Phones: the name links to the main page, so the "Main" item leaves the top bar to make room */
+@media (max-width:760px){
+  .bar nav > [data-nav="main"]{display:none;}
+  .bar nav > [data-nav="main"] + *{margin-left:auto;}
 }
 /* Narrowest phones (<= 400px): tighten the top bar so as much of the page links shows as possible; the rest scrolls with faded edges */
 @media (max-width:400px){
