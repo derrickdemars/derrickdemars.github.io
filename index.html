@@ -54,7 +54,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Sans+3:ital,wght@0,400;0,600;1,400&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 <style>
 #pz-root button:hover{filter:brightness(.97);}
 @keyframes pzPop{0%{transform:scale(1)}35%{transform:scale(1.2)}60%{transform:scale(.97)}100%{transform:scale(1)}}
@@ -215,8 +215,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="screen" id="top" data-screen-label="Home">
 
     <header class="bar">
-      <a class="name" href="#top" data-plain="1">Derrick DeMars</a>
-      <nav aria-label="Site"><span aria-current="page">Main</span><a href="/spectra-explorer/">Spectra Explorer</a><a href="/manuscript-map/">Manuscript Map</a></nav>
+      <a class="name" href="/" data-plain="1">Derrick DeMars</a>
+      <nav aria-label="Site"><span aria-current="page" data-nav="main">Main</span><a href="/spectra-explorer/">Spectra Explorer</a><a href="/manuscript-map/">Manuscript Map</a></nav>
     </header>
 
   <div class="page" data-r="page">
@@ -364,7 +364,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div data-r="pubrow" style="display:grid; grid-template-columns:16px 1fr 104px; gap:10px; padding:18px 0 0; margin-top:18px; border-top:1px solid #e4e0d8; align-items:baseline;">
           <div style="font-family:'IBM Plex Mono',monospace; font-size:13px; color:#54514a;">9</div>
-          <div data-r="pubtext" style="font-size:15px; line-height:1.5;"><span style="font-weight:600;">DeMars, D.</span> Regrowth rigidity of the iterated doubling for odd cycles.</div>
+          <div data-r="pubtext" style="font-size:15px; line-height:1.5;"><span style="font-weight:600;">DeMars, D.</span> Regrowth rigidity of the iterated doubling for odd cycles. <a data-preprint href="" target="_blank" rel="noopener" style="color:#2a6fdb; text-decoration:none; border-bottom:1px solid rgba(42,111,219,.35);">Preprint</a></div>
           <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:#7a5aa8; justify-self:end;">● In Preparation</span>
         </div>
         <div data-r="pubrow" style="display:grid; grid-template-columns:16px 1fr 104px; gap:10px; padding:18px 0 0; margin-top:18px; border-top:1px solid #e4e0d8; align-items:baseline;">
@@ -389,12 +389,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div data-r="pubrow" style="display:grid; grid-template-columns:16px 1fr 104px; gap:10px; padding:18px 0 0; margin-top:18px; border-top:1px solid #e4e0d8; align-items:baseline;">
           <div style="font-family:'IBM Plex Mono',monospace; font-size:13px; color:#54514a;">4</div>
-          <div data-r="pubtext" style="font-size:15px; line-height:1.5;"><span style="font-weight:600;">DeMars, D.</span> Gallai colorings with no monochromatic triangle or five-cycle: completion, decorated trees and the Kraft equality.</div>
+          <div data-r="pubtext" style="font-size:15px; line-height:1.5;"><span style="font-weight:600;">DeMars, D.</span> Gallai colorings with no monochromatic triangle or five-cycle: completion, decorated trees and the Kraft equality. <a data-preprint href="" target="_blank" rel="noopener" style="color:#2a6fdb; text-decoration:none; border-bottom:1px solid rgba(42,111,219,.35);">Preprint</a></div>
           <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:#7a5aa8; justify-self:end;">● In Preparation</span>
         </div>
         <div data-r="pubrow" style="display:grid; grid-template-columns:16px 1fr 104px; gap:10px; padding:18px 0 0; margin-top:18px; border-top:1px solid #e4e0d8; align-items:baseline;">
           <div style="font-family:'IBM Plex Mono',monospace; font-size:13px; color:#54514a;">3</div>
-          <div data-r="pubtext" style="font-size:15px; line-height:1.5;"><span style="font-weight:600;">DeMars, D.</span> Forbidding monochromatic graphs and rainbow four-cycles: a reduction to Gallai colorings.</div>
+          <div data-r="pubtext" style="font-size:15px; line-height:1.5;"><span style="font-weight:600;">DeMars, D.</span> Forbidding monochromatic graphs and rainbow four-cycles: a reduction to Gallai colorings. <a data-preprint href="" target="_blank" rel="noopener" style="color:#2a6fdb; text-decoration:none; border-bottom:1px solid rgba(42,111,219,.35);">Preprint</a></div>
           <span style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:#b07d22; justify-self:end;">● Submitted</span>
         </div>
         <div data-r="pubrow" style="display:grid; grid-template-columns:16px 1fr 104px; gap:10px; padding:18px 0 0; margin-top:18px; border-top:1px solid #e4e0d8; align-items:baseline;">
@@ -828,7 +828,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script>
 /* Site behaviors: identical on every page of derrickdemars.com.
    1. The top-bar name plays a short press animation when tapped or clicked.
-   2. The name and "Back to top" (both href="#top") scroll smoothly to the top of the page
+   2. "Back to top" (href="#top") scrolls smoothly to the top of the page
       (an instant jump for visitors who prefer reduced motion), without adding #top to the address.
    3. When the top-bar links do not fit (phones), they scroll sideways: the current page starts centered
       (as near the middle as the scroll allows), and data-fade marks which edges have more to scroll to,
